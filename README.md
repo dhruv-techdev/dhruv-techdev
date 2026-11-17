@@ -3,7 +3,7 @@
 <br>
 
 <h1>
-  <samp>Hi, I'm Dhrvv!!</samp><br>
+  <samp>Hi, I'm Dhrvv!</samp><br>
 </h1>
 
 <br>
