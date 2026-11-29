@@ -1,36 +1,69 @@
-<div align="center">
+<pre>
+┌──────────────────────────────────────────────────────┐
+│ DHRUV PATEL                                          │
+│ software developer ..................... toronto, on │
+│                                                      │
+│ > backend · infra · cloud · ai                       │
+│ > go · python · typescript · java                    │
+│ > open source: kubernetes, argo cd, loki, superset_  │
+└──────────────────────────────────────────────────────┘
 
-<br>
+── ᴍᴇʀɢᴇᴅ ──────────────────────────────────────────────
 
-<h1>
-  <samp>Hi, I'm Dhrvv!!</samp><br>
-</h1>
+  kubernetes    <a href="https://github.com/kubernetes/kubectl/issues/1892">kubectl#1892</a> → <a href="https://github.com/kubernetes/kubernetes/pull/143385">#143385</a>
+                -v= in args raised klog verbosity, leaked headers
 
-<br>
+  argo cd       <a href="https://github.com/argoproj/argo-cd/issues/30449">#30449</a> → <a href="https://github.com/argoproj/argo-cd/pull/30450">#30450</a>
+                podlogs goroutine leak on client disconnect
 
-<img src="./Cozy Coding Rain.svg" width="800" alt="Cozy coding" />
+  grafana loki  <a href="https://github.com/grafana/loki/issues/25905">#25905</a> → <a href="https://github.com/grafana/loki/pull/25906">#25906</a>
+                renamed logfmt label got the wrong value
 
-<br>
-<br>
+  pg_lake       <a href="https://github.com/Snowflake-Labs/pg_lake/issues/771">#771</a> → <a href="https://github.com/Snowflake-Labs/pg_lake/pull/772">#772</a>
+                partition pruning skipped matching rows
 
-<samp>Software Developer · shipping fast, fixing fast</samp></br>
+  superset      <a href="https://github.com/apache/superset/issues/45434">#45434</a> → <a href="https://github.com/apache/superset/pull/45435">#45435</a>
+                hive week grain split weeks across buckets
 
-<br>
-<br>
+  superset      <a href="https://github.com/apache/superset/pull/45789">#45789</a>
+                week grain tested against real hive in ci
 
-[![Portfolio](https://img.shields.io/badge/portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dhruv-techdev.vercel.app)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruv-p-20b959288)
-&nbsp;
-[![Medium](https://img.shields.io/badge/medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@dhruv2552)
-&nbsp;
-[![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/dhruvtechdev)
-&nbsp;
-[![LeetCode](https://img.shields.io/badge/leetcode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/dhruv-techdev/)
-&nbsp;
-[![Email](https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhruv153908@gmail.com)
+  superset      <a href="https://github.com/apache/superset/issues/45436">#45436</a> → <a href="https://github.com/apache/superset/pull/45437">#45437</a>
+                jinja filters dropped 0 and false values
 
-<br>
-<br>
+  superset      <a href="https://github.com/apache/superset/issues/45857">#45857</a> → <a href="https://github.com/apache/superset/pull/45858">#45858</a>
+                oracle/impala week start shifted yearly
 
-</div>
+  playwright    <a href="https://github.com/microsoft/playwright/issues/43630">#43630</a> → fix adopted
+                header-only routes bypassed origin flags
+
+── ᴏᴘᴇɴ ────────────────────────────────────────────────
+
+  rails         <a href="https://github.com/rails/rails/issues/59419">#59419</a> → <a href="https://github.com/rails/rails/pull/59420">#59420</a>
+                TimeWithZone#change(offset:) wrong in dst
+
+  rails         <a href="https://github.com/rails/rails/issues/59215">#59215</a> → <a href="https://github.com/rails/rails/pull/59216">#59216</a>
+                dotted filter_parameters missed nested keys
+
+  airflow       <a href="https://github.com/apache/airflow/issues/75528">#75528</a> → <a href="https://github.com/apache/airflow/pull/75530">#75530</a>
+                overnight window took false branch
+
+  gin           <a href="https://github.com/gin-gonic/gin/issues/4899">#4899</a> → <a href="https://github.com/gin-gonic/gin/pull/4900">#4900</a>
+                render mutated caller's headers map
+
+  firestone     <a href="https://github.com/firestoned/firestone/issues/94">#94</a> → <a href="https://github.com/firestoned/firestone/pull/95">#95</a>
+                asyncapi generation crashed, KeyError
+
+  firestone     <a href="https://github.com/firestoned/firestone/issues/96">#96</a> → <a href="https://github.com/firestoned/firestone/pull/97">#97</a>
+                resource-wide security ignored
+
+── ᴘʀᴏᴊᴇᴄᴛs ────────────────────────────────────────────
+
+  shopsphere    microservices e-commerce, kafka sagas
+  fragments     file storage api on aws
+  falconx       ai voice agent · 2nd at techto hackathon
+
+── ᴄᴏɴᴛᴀᴄᴛ ─────────────────────────────────────────────
+
+  <a href="mailto:dhruv.patel.xdev@gmail.com">mail</a> · <a href="https://dhruv-techdev.vercel.app">web</a> · <a href="https://www.linkedin.com/in/dhruv-p-20b959288">linkedin</a>
+</pre>
