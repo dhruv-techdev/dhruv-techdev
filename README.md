@@ -51,12 +51,6 @@
   gin           <a href="https://github.com/gin-gonic/gin/issues/4899">#4899</a> → <a href="https://github.com/gin-gonic/gin/pull/4900">#4900</a>
                 render mutated caller's headers map
 
-  firestone     <a href="https://github.com/firestoned/firestone/issues/94">#94</a> → <a href="https://github.com/firestoned/firestone/pull/95">#95</a>
-                asyncapi generation crashed, KeyError
-
-  firestone     <a href="https://github.com/firestoned/firestone/issues/96">#96</a> → <a href="https://github.com/firestoned/firestone/pull/97">#97</a>
-                resource-wide security ignored
-
 ── ᴘʀᴏᴊᴇᴄᴛs ────────────────────────────────────────────
 
   shopsphere    microservices e-commerce, kafka sagas
