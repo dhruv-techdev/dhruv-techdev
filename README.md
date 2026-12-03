@@ -17,6 +17,9 @@
                 ↳ 3.5         <a href="https://github.com/argoproj/argo-cd/pull/30460">#30460</a> → <a href="https://github.com/argoproj/argo-cd/releases/tag/v3.5.7">v3.5.7</a>
                 ↳ 3.6         <a href="https://github.com/argoproj/argo-cd/pull/30461">#30461</a> → <a href="https://github.com/argoproj/argo-cd/releases/tag/v3.6.0">v3.6.0</a>
 
+  grafana loki  <a href="https://github.com/grafana/loki/pull/25906">#25906</a> → main
+                ↳ release     <a href="https://github.com/grafana/loki/pull/26810">#26810</a> → v3.9.0 (scheduled)
+
   pg_lake       <a href="https://github.com/Snowflake-Labs/pg_lake/pull/772">#772</a> → main
                 ↳ shipped     v3.6
 
