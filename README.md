@@ -3,7 +3,7 @@
 │ DHRUV PATEL                                          │
 │ software developer ..................... toronto, on │
 │                                                      │
-│ > backend · infra · cloud · ai                       │
+│ > full stack                                         │
 │ > go · python · typescript · java                    │
 │ > open source: kubernetes, argo cd, loki, superset_  │
 └──────────────────────────────────────────────────────┘
