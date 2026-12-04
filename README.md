@@ -14,7 +14,7 @@
   kubernetes    <a href="https://github.com/kubernetes/kubernetes/pull/143385">#143385</a> → milestone v1.38
                 ↳ openshift   <a href="https://github.com/openshift/kubernetes/pull/2835">#2835</a>
 
-  react         <a href="https://github.com/react/react/issues/38545">#38545</a> → <a href="https://github.com/react/react/pull/38546">#38546</a>
+  react         <a href="https://github.com/react/react/pull/38546">#38546</a> → main
                 
   argo cd       <a href="https://github.com/argoproj/argo-cd/pull/30450">#30450</a> → master
                 ↳ 3.5         <a href="https://github.com/argoproj/argo-cd/pull/30460">#30460</a> → <a href="https://github.com/argoproj/argo-cd/releases/tag/v3.5.7">v3.5.7</a>
