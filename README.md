@@ -85,23 +85,8 @@
 
   falconx       ai voice agent · 2nd at techto hackathon
 
-  ai job search assistant
-                ↳ <a href="https://ai-job-search-assistant.vercel.app/">live demo</a>
-
-  rsc storybook bridge
-                ↳ <a href="https://rsc-storybook-bridge-demo-app.vercel.app/?path=/docs/start-here-overview--docs">live demo</a>
-
-  react 19 migration safety net
-                ↳ <a href="https://react19-migration-safety-net.vercel.app/">live demo</a>
-
   sse streaming reliability kit
                 ↳ <a href="https://sse-streaming-reliability-kit.vercel.app/">live demo</a>
-
-  continuum     
-                ↳ <a href="https://continuum-live-iota.vercel.app/">live demo</a>
-
-  vibecart      
-                ↳ <a href="https://vibecart-staging.vercel.app">live demo</a>
 
 ── ᴄᴏɴᴛᴀᴄᴛ ─────────────────────────────────────────────
 
